@@ -6,11 +6,6 @@
   scroll-padding-block: var(--margin);
 }
 
-.samling__anvisning {
-  margin-inline: calc(round(down, var(--cols) / 8, 1) * (var(--col) + var(--gutter)));
-  margin-block-end: calc(var(--falt-block) / var(--rows));
-}
-
 .samling__lista {
   display: grid;
   grid-template-columns: repeat(clamp(2, var(--cols) - 2, 6), minmax(0, 1fr));

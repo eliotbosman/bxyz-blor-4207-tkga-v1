@@ -1,14 +1,37 @@
 /* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
 .atlas__karta {
+  position: relative;
   block-size: calc(var(--falt-block) / 2);
   isolation: isolate;
+  overflow: clip;
   border-radius: var(--a);
-  background: var(--linje);
+  background: var(--palett-papper);
+  font: inherit;
   text-shadow: none;
+}
+
+.atlas__karta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: var(--lager-innehall);
+  background-image: url("../assets/raster.svg");
+  background-size: var(--raster-grund) auto;
+  mix-blend-mode: overlay;
+  opacity: var(--raster-styrka);
+  pointer-events: none;
 }
 
 .arkiv__artikel > .atlas__karta {
   margin-block-start: var(--stroke);
+}
+
+.atlas__karta > .leaflet-pane {
+  z-index: var(--lager-bas);
+}
+
+.atlas__karta .leaflet-tile-pane {
+  filter: grayscale(1) var(--raster-ton);
 }
 
 .atlas__karta .leaflet-tile {
@@ -20,4 +43,34 @@
   fill-opacity: 1;
   stroke: var(--yta);
   stroke-width: var(--fokus);
+}
+
+.atlas__karta .leaflet-control-zoom {
+  display: flex;
+  gap: var(--baseline);
+  margin: var(--gutter);
+  border: 0;
+}
+
+.atlas__karta .leaflet-control-zoom > a {
+  inline-size: var(--traff);
+  block-size: var(--traff);
+  border: 0;
+  border-radius: var(--a);
+  background: var(--yta);
+  color: var(--text);
+  font: inherit;
+  line-height: var(--traff);
+}
+
+.atlas__karta .leaflet-control-attribution {
+  padding-inline: var(--fyllnad);
+  background: var(--yta);
+  color: var(--text);
+  font-size: var(--typ-fot);
+  line-height: var(--typ-fot-hojd);
+}
+
+.atlas__karta .leaflet-control-attribution a {
+  color: inherit;
 }
