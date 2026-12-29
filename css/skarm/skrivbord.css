@@ -60,7 +60,7 @@
   grid-column: 1 / span 2;
   grid-row: 1;
   align-self: end;
-  max-block-size: 100%;
+  --bildhojd: calc(var(--falt-block) / var(--rows) * 8);
 }
 
 .navigator__vinjett + .navigator__vinjett[data-raster] {
@@ -93,7 +93,7 @@
 .navigator__plansch[data-raster] {
   grid-column: 5 / -1;
   grid-row: 1 / -1;
-  max-block-size: 100%;
+  --bildhojd: calc(var(--falt-block) / var(--rows) * 16);
 }
 
 .navigator__nod {
