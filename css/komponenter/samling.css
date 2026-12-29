@@ -34,13 +34,22 @@
   block-size: auto;
   aspect-ratio: var(--ratio-bild);
   border-radius: var(--a);
-  background: var(--palett-papper);
+  background: none;
   --poster-color: transparent;
 }
 
+.samling__yta[data-raster]::before,
+.samling__yta[data-raster]::after {
+  content: none;
+}
+
 .samling__yta > model-viewer {
+  --cell: calc(var(--behallare-inline) / var(--raster-celler));
   inline-size: 100%;
   block-size: 100%;
+  background: none;
+  mask-image: radial-gradient(circle, var(--palett-svart) 50%, color-mix(in srgb, var(--palett-svart) calc((1 - var(--raster-styrka)) * 100%), transparent));
+  mask-size: var(--cell) var(--cell);
 }
 
 .samling__yta > model-viewer::part(default-progress-bar) {
