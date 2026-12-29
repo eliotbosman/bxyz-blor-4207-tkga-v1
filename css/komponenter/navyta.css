@@ -1,0 +1,50 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+.navyta {
+  view-transition-name: navyta;
+  z-index: var(--lager-meny);
+  pointer-events: none;
+  display: grid;
+  grid-template-columns: var(--spar);
+  grid-template-rows: var(--traff) 1fr repeat(3, var(--traff));
+  column-gap: var(--gutter);
+  block-size: var(--falt-block);
+  padding: var(--margin);
+}
+
+.navyta:has(.navyta__lista > :nth-child(4)) {
+  grid-template-rows: var(--traff) 1fr repeat(4, var(--traff));
+}
+
+.navyta__hem,
+.navyta__lista:first-of-type {
+  grid-column: 1;
+}
+
+.navyta__om,
+.navyta__lista:last-of-type {
+  grid-column: -2;
+  text-align: end;
+}
+
+.navyta__hem,
+.navyta__om {
+  grid-row: 1;
+}
+
+.navyta__lista {
+  display: grid;
+  grid-row: -4 / -1;
+  grid-template-rows: subgrid;
+}
+
+.navyta__lista:has(> :nth-child(4)) {
+  grid-row: -5 / -1;
+}
+
+.navyta__lank {
+  pointer-events: auto;
+  display: block;
+  padding-inline: var(--fyllnad);
+  border-block-end: var(--stroke) solid var(--text);
+  text-decoration: none;
+}

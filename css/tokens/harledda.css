@@ -1,0 +1,35 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+:root {
+  --u: calc(var(--a) * 8);
+  --gutter: calc(var(--a) * 2);
+  --margin: calc(var(--a) * 2);
+  --nod: calc(var(--falt-block) / var(--rows) / var(--ratio-nod));
+  --radgap: var(--gutter);
+  --fyllnad: var(--a);
+  --baseline: var(--a);
+  --stroke: calc(var(--a) / 4);
+  --marke: calc(var(--a) * 2);
+  --traff: calc(var(--a) * 6);
+  --fokus: calc(var(--stroke) * 2);
+  --col: calc(
+    (
+        var(--falt-inline)
+        - (2 * var(--margin))
+        - ((var(--cols) - 1) * var(--gutter))
+      )
+    / var(--cols)
+  );
+  --spar: repeat(var(--cols), minmax(0, 1fr));
+  --media-hojd: calc(var(--falt-block) - (2 * var(--margin)));
+
+  --typ-fot: calc(var(--a) * 3);
+  --typ-fot-hojd: calc(var(--a) * 4);
+  --typ-brod: calc(var(--a) * 4);
+  --typ-brod-hojd: calc(var(--a) * 6);
+
+  --lager-bas: 0;
+  --lager-innehall: 1;
+  --lager-meny: 2;
+  --lager-overlagg: 3;
+  --lager-dev: 9;
+}

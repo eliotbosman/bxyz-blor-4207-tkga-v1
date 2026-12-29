@@ -1,0 +1,204 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+@font-face {
+  font-family: "AUTHENTIC Sans 60";
+  src: url("../../assets/typsnitt/authentic-sans-60.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --palett-svart: #111111;
+  --palett-papper: #f6f5f1;
+  --palett-signal: #2b44a9;
+  --palett-rosa: #e4007c;
+  --palett-matt-marginal: #e4007c;
+  --palett-matt-spalt: #7b2ff7;
+  --palett-matt-spaltgap: #00a3d9;
+  --palett-matt-radgap: #ff6a00;
+  --palett-matt-fyllnad: #00a650;
+  --palett-matt-baslinje: #2b6cff;
+  --palett-matt-typ: #e5231b;
+  --palett-matt-traff: #b58900;
+
+  --typsnitt: "AUTHENTIC Sans 60", Arial, sans-serif;
+  --typsnitt-rubrik: var(--typsnitt);
+  --typsnitt-b: var(--typsnitt);
+  --vikt-brod: 300;
+  --vikt-rubrik: var(--vikt-brod);
+
+  --linje: color-mix(in srgb, var(--text) 48%, var(--yta));
+  --dampad: color-mix(in srgb, var(--text) 82%, var(--yta));
+  --glod-styrka: 0.55;
+  --glod: color-mix(in srgb, var(--text) calc(var(--glod-styrka) * 100%), transparent);
+  --linje-glod: color-mix(in srgb, var(--linje) calc(var(--glod-styrka) * 100%), transparent);
+  --korn-tryck: calc(var(--korn-styrka) * 2);
+  --korn-gang: screen;
+  --lupp-skugga: color-mix(in srgb, var(--palett-svart) 78%, transparent);
+
+  --dev-kolumn: color-mix(in srgb, var(--palett-rosa) 14%, transparent);
+  --dev-rad: color-mix(in srgb, var(--palett-signal) 45%, transparent);
+  --dev-baslinje: color-mix(in srgb, var(--palett-signal) 14%, transparent);
+  --dev-yta: var(--palett-svart);
+  --dev-text: var(--palett-papper);
+  --dev-aktiv: var(--palett-signal);
+  --dev-lyft: var(--palett-rosa);
+
+  --yta: #bdc251;
+  --text: #242047;
+  --accent: #48246c;
+  --band-ett: #b13c90;
+  --band-ett-text: #ffffff;
+  --band-tva: #5aa0a5;
+  --band-tva-text: #080609;
+  --band-tre: #493a9c;
+  --band-tre-text: #ffffff;
+  color-scheme: dark;
+}
+
+html[data-tema="korall"] {
+  --yta: #aaa3a5;
+  --text: #361b22;
+  --accent: #5e222d;
+  --band-ett: #e25f67;
+  --band-ett-text: #080609;
+  --band-tva: #b7c3ca;
+  --band-tva-text: #080609;
+  --band-tre: #dc965b;
+  --band-tre-text: #080609;
+}
+
+html[data-tema="violett"] {
+  --yta: #542eb1;
+  --text: #faf3ff;
+  --accent: #9df4de;
+  --band-ett: #59b0a5;
+  --band-ett-text: #080609;
+  --band-tva: #e99264;
+  --band-tva-text: #080609;
+  --band-tre: #c9d751;
+  --band-tre-text: #080609;
+}
+
+html[data-tema="eko"] {
+  --yta: #140920;
+  --text: #f0e9f6;
+  --accent: #dcb5ff;
+  --band-ett: #6242bd;
+  --band-ett-text: #ffffff;
+  --band-tva: #ab3d6b;
+  --band-tva-text: #ffffff;
+  --band-tre: #b99ad1;
+  --band-tre-text: #080609;
+}
+
+html[data-tema="raster"] {
+  --yta: #e3e4de;
+  --text: #232c4a;
+  --accent: #354ca1;
+  --band-ett: #9fdadf;
+  --band-ett-text: #080609;
+  --band-tva: #e47c68;
+  --band-tva-text: #080609;
+  --band-tre: #d3bb69;
+  --band-tre-text: #080609;
+}
+
+html[data-tema="mossa"] {
+  --yta: #28322a;
+  --text: #e3e9d9;
+  --accent: #ccd052;
+  --band-ett: #939d42;
+  --band-ett-text: #080609;
+  --band-tva: #ce795e;
+  --band-tva-text: #080609;
+  --band-tre: #bbc5c0;
+  --band-tre-text: #080609;
+}
+
+html[data-tema="koppar"] {
+  --yta: #cab38c;
+  --text: #3d2516;
+  --accent: #663121;
+  --band-ett: #a14931;
+  --band-ett-text: #ffffff;
+  --band-tva: #a7d5c9;
+  --band-tva-text: #080609;
+  --band-tre: #62462c;
+  --band-tre-text: #ffffff;
+}
+
+html[data-tema="ornament"] {
+  --yta: #f0bcbd;
+  --text: #382644;
+  --accent: #573572;
+  --band-ett: #bcb45b;
+  --band-ett-text: #080609;
+  --band-tva: #6e9e93;
+  --band-tva-text: #080609;
+  --band-tre: #6a4f7a;
+  --band-tre-text: #ffffff;
+}
+
+html[data-tema="svall"] {
+  --yta: #98d6d9;
+  --text: #2e2227;
+  --accent: #6a2c26;
+  --band-ett: #6da8ab;
+  --band-ett-text: #080609;
+  --band-tva: #d49d66;
+  --band-tva-text: #080609;
+  --band-tre: #6b3e32;
+  --band-tre-text: #ffffff;
+}
+
+html[data-tema="interferens"] {
+  --yta: #a4d5ec;
+  --text: #30234e;
+  --accent: #533567;
+  --band-ett: #586ab8;
+  --band-ett-text: #ffffff;
+  --band-tva: #b64455;
+  --band-tva-text: #ffffff;
+  --band-tre: #e5a386;
+  --band-tre-text: #080609;
+}
+
+html[data-tema="iris"] {
+  --yta: #bfc0b9;
+  --text: #301a1b;
+  --accent: #702c22;
+  --band-ett: #d67656;
+  --band-ett-text: #080609;
+  --band-tva: #583328;
+  --band-tva-text: #ffffff;
+  --band-tre: #889195;
+  --band-tre-text: #080609;
+}
+
+html[data-tema="fosfor"] {
+  --yta: #0a0906;
+  --text: #f68a1e;
+  --accent: #19d07a;
+  --band-ett: #19d07a;
+  --band-ett-text: #080609;
+  --band-tva: #f68a1e;
+  --band-tva-text: #080609;
+  --band-tre: #c06b18;
+  --band-tre-text: #080609;
+}
+
+:root {
+  --matt-marginal: var(--palett-matt-marginal);
+  --matt-spalt: var(--palett-matt-spalt);
+  --matt-spaltgap: var(--palett-matt-spaltgap);
+  --matt-radgap: var(--palett-matt-radgap);
+  --matt-fyllnad: var(--palett-matt-fyllnad);
+  --matt-baslinje: var(--palett-matt-baslinje);
+  --matt-typ: var(--palett-matt-typ);
+  --matt-traff: var(--palett-matt-traff);
+  --ton-marginal: color-mix(in srgb, var(--matt-marginal) 24%, var(--yta));
+  --ton-spaltgap: color-mix(in srgb, var(--matt-spaltgap) 24%, var(--yta));
+  --ton-radgap: color-mix(in srgb, var(--matt-radgap) 24%, var(--yta));
+  --ton-fyllnad: color-mix(in srgb, var(--matt-fyllnad) 24%, var(--yta));
+}

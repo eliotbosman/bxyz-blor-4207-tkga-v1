@@ -1,0 +1,176 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+.navigator {
+  display: grid;
+  align-content: center;
+  block-size: var(--falt-block);
+  padding-inline: var(--margin);
+}
+
+.navigator__linje {
+  display: flex;
+  gap: var(--gutter);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+
+  background:
+    linear-gradient(var(--linje), var(--linje)) center / 100% var(--stroke) no-repeat,
+    linear-gradient(transparent, var(--linje-glod), transparent) center / 100% calc(var(--baseline) * 2) no-repeat;
+}
+
+.navigator__linje[data-rorelse="bladdra"] {
+  scroll-snap-type: none;
+}
+
+.navigator__uppslag {
+  position: relative;
+  display: grid;
+  flex: 0 0 100%;
+  grid-template-columns: var(--spar);
+  grid-auto-rows: minmax(0, auto);
+  column-gap: var(--gutter);
+  scroll-snap-align: start;
+}
+
+.navigator__uppslag > * {
+  grid-column: 1 / -1;
+}
+
+.navigator__uppslag:nth-child(3n + 1) {
+  --band: var(--band-ett);
+  --band-text: var(--band-ett-text);
+}
+
+.navigator__uppslag:nth-child(3n + 2) {
+  --band: var(--band-tva);
+  --band-text: var(--band-tva-text);
+}
+
+.navigator__uppslag:nth-child(3n + 3) {
+  --band: var(--band-tre);
+  --band-text: var(--band-tre-text);
+}
+
+.navigator__nod {
+  justify-self: start;
+  inline-size: var(--nod);
+  block-size: var(--nod);
+  background: var(--text);
+  box-shadow: 0 0 var(--baseline) var(--glod);
+}
+
+.navigator__lank {
+  text-decoration: none;
+}
+
+.navigator__band {
+  display: flex;
+  align-items: center;
+  gap: var(--gutter);
+  min-block-size: var(--traff);
+  padding: var(--fyllnad);
+  background: var(--band);
+  border-radius: var(--a);
+  color: var(--band-text);
+  --band-glod: color-mix(in srgb, var(--band-text) calc(var(--glod-styrka) * 100%), transparent);
+  text-shadow: 0 0 var(--baseline) var(--band-glod), 0 0 calc(var(--u) / 2) var(--band-glod);
+}
+
+.navigator__band::after {
+  content: "";
+  inline-size: var(--marke);
+  border-block-start: var(--stroke) solid currentColor;
+  box-shadow: 0 0 var(--baseline) var(--band-glod);
+  margin-inline-start: auto;
+}
+
+.navigator__band:is(:hover, :focus-visible) .navigator__namn {
+  text-decoration: underline;
+}
+
+.navigator__namn {
+  font-family: var(--typsnitt-b);
+  font-size: var(--typ-fot);
+  line-height: var(--typ-fot-hojd);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: calc(var(--stroke) / 2);
+  white-space: nowrap;
+}
+
+.navigator__text {
+  padding: var(--fyllnad);
+  border-block-start: var(--stroke) solid var(--linje);
+  box-shadow: 0 calc(-1 * var(--stroke)) var(--baseline) var(--linje-glod);
+  background: var(--yta);
+  font-family: var(--typsnitt-b);
+  font-size: var(--typ-fot);
+  line-height: var(--typ-fot-hojd);
+}
+
+.navigator__text > b {
+  display: block;
+  color: var(--dampad);
+  font-weight: inherit;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: calc(var(--stroke) / 2);
+  text-transform: uppercase;
+}
+
+.navigator__vinjett[data-raster],
+.navigator__plansch[data-raster] {
+  align-self: center;
+  justify-self: center;
+  appearance: none;
+  border: 0;
+  inline-size: auto;
+  max-inline-size: 100%;
+  max-block-size: calc(var(--falt-block) / var(--rows) * 4);
+}
+
+
+.navigator__nummer {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-start: 0;
+  font-family: var(--typsnitt-b);
+  font-size: var(--typ-fot);
+  line-height: var(--typ-fot-hojd);
+}
+
+.navigator__reglage {
+  display: none;
+}
+
+.navigator__lupp {
+  max-inline-size: calc(var(--falt-inline) - 2 * var(--margin));
+  max-block-size: var(--media-hojd);
+  padding: var(--gutter);
+  border: var(--stroke) solid var(--linje);
+  box-shadow: 0 0 var(--baseline) var(--linje-glod);
+  background: var(--yta);
+  color: var(--text);
+}
+
+.navigator__lupp::backdrop {
+  background: var(--lupp-skugga);
+}
+
+.navigator__lupp > form {
+  display: flex;
+  justify-content: end;
+  margin-block-end: var(--gutter);
+}
+
+.navigator__lupp button {
+  min-block-size: var(--traff);
+  padding-inline: var(--fyllnad);
+  border: var(--stroke) solid var(--linje);
+  box-shadow: 0 0 var(--baseline) var(--linje-glod);
+  background: var(--yta);
+}
+
+.navigator__lupp [data-raster] > img {
+  inline-size: auto;
+  block-size: auto;
+  max-block-size: calc(var(--media-hojd) - var(--traff) - 3 * var(--gutter) - 2 * var(--stroke));
+}

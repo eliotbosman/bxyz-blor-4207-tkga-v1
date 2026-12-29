@@ -1,0 +1,71 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+.arkiv {
+  display: grid;
+  grid-template-columns: var(--spar);
+  grid-template-rows: minmax(0, 1fr);
+  column-gap: var(--gutter);
+  block-size: var(--falt-block);
+  padding-inline: var(--margin);
+}
+
+.arkiv__yta {
+  grid-column: 2 / -2;
+  padding-block: var(--margin);
+  overflow-y: auto;
+}
+
+.arkiv__rad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  min-block-size: var(--traff);
+  line-height: calc(var(--typ-brod-hojd) - var(--stroke));
+  border-block-end: var(--stroke) solid var(--text);
+}
+
+.arkiv__rad > * {
+  padding-inline: var(--fyllnad);
+}
+
+.arkiv__rad > :nth-child(2) {
+  grid-column: 2 / -2;
+}
+
+.arkiv__huvud {
+  position: sticky;
+  inset-block-start: calc(var(--margin) * -1);
+  background: var(--yta);
+}
+
+.arkiv__post > summary {
+  list-style: none;
+}
+
+.arkiv__post > summary::-webkit-details-marker {
+  display: none;
+}
+
+.arkiv__artikel {
+  line-height: var(--typ-brod-hojd);
+}
+
+.arkiv__artikel > * {
+  margin-block: var(--traff) calc(var(--traff) - var(--stroke));
+}
+
+.arkiv__artikel > .arkiv__galleri {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: var(--gutter);
+  margin-block-start: var(--stroke);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.arkiv__galleri > li {
+
+  flex: 0 0 100%;
+  aspect-ratio: var(--ratio-bild);
+  background: var(--linje);
+  scroll-snap-align: start;
+}

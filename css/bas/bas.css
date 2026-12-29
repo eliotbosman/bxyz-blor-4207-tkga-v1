@@ -1,0 +1,109 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+
+html {
+  overflow-y: clip;
+  background: var(--yta);
+  color: var(--text);
+  font-family: var(--typsnitt);
+  font-weight: var(--vikt-brod);
+  font-synthesis: none;
+  text-shadow: 0 0 var(--baseline) var(--glod), 0 0 calc(var(--u) / 2) var(--glod);
+  transition: background-color var(--dur-2) var(--ease), color var(--dur-2) var(--ease);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: var(--lager-overlagg);
+  background-image: url("../../assets/korn.svg");
+  background-size: var(--korn-grund) auto;
+  opacity: var(--korn-tryck);
+  mix-blend-mode: var(--korn-gang);
+  pointer-events: none;
+}
+
+body {
+  block-size: var(--falt-block);
+  overflow-y: clip;
+  font-size: var(--typ-brod);
+  line-height: var(--typ-brod-hojd);
+}
+
+img,
+[data-raster],
+[data-raster]::after {
+  border-radius: var(--a);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-size: var(--typ-brod);
+  line-height: var(--typ-brod-hojd);
+  font-weight: var(--vikt-brod);
+}
+
+small {
+  font-size: var(--typ-fot);
+  line-height: var(--typ-fot-hojd);
+}
+
+p + p {
+  margin-block-start: var(--typ-brod-hojd);
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: var(--stroke);
+  text-underline-offset: var(--baseline);
+}
+
+:focus-visible {
+  outline: var(--fokus) solid var(--accent);
+  outline-offset: var(--stroke);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--yta);
+}
+
+html[data-axel="y"] {
+  overflow-x: clip;
+}
+
+html[data-axel="x"] {
+  overflow-y: clip;
+}
+
+html[data-a11y-krom="av"] {
+  scrollbar-width: none;
+}
+
+html[data-a11y-krom="av"]::-webkit-scrollbar {
+  display: none;
+}
+
+html[data-a11y-krom="av"] ::selection {
+  background: transparent;
+  color: inherit;
+}
+
+* {
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+.stomme__spalt,
+.samling__text,
+.projekt__etikett,
+.navigator__namn,
+.projekt__mosaik > [data-slag="uppgift"] > p,
+.projekt__mosaik > [data-slag="kalla"] > p {
+  text-transform: uppercase;
+}

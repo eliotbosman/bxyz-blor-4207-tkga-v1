@@ -1,0 +1,28 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+.arkiv__yta {
+  padding-block: calc(var(--margin) + var(--u)) calc(var(--margin) + var(--traff) * 3 + var(--u));
+}
+
+.arkiv__yta {
+  grid-column: 1 / -1;
+}
+
+.stomme {
+  display: none;
+}
+
+.samling {
+  padding-block: calc(var(--margin) + var(--u)) calc(var(--margin) + var(--traff) * 3);
+}
+
+.samling__post[data-vidgad] .samling__yta {
+  block-size: calc(var(--falt-block) - var(--traff) * 8);
+}
+
+.projekt {
+  padding-block: var(--u) calc(var(--traff) * 3 + var(--u));
+}
+
+.navyta__lank {
+  background: var(--yta);
+}
