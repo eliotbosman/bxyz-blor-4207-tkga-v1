@@ -1,0 +1,98 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+.projekt {
+  block-size: var(--falt-block);
+  overflow-y: auto;
+  padding-inline: var(--margin);
+}
+
+.projekt__mosaik {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--traff) var(--gutter);
+  padding-block: calc(var(--traff) * 2) var(--traff);
+}
+
+.projekt__mosaik > * {
+  min-inline-size: 0;
+  padding-inline: var(--fyllnad);
+  hyphens: auto;
+}
+
+.projekt__etikett {
+  display: block;
+  font-family: var(--typsnitt-b);
+  font-size: var(--typ-fot);
+  line-height: calc(var(--typ-fot-hojd) - var(--stroke));
+  border-block-end: var(--stroke) solid var(--text);
+  box-shadow: 0 var(--stroke) var(--baseline) var(--glod);
+}
+
+.projekt__mosaik > [data-slag="text"] {
+  grid-column: 1 / -1;
+}
+
+.projekt__mosaik > [data-slag][data-lupp] {
+  grid-column: 1 / -1;
+}
+
+.projekt__bild {
+  aspect-ratio: var(--ratio-bild);
+  background: var(--linje);
+}
+
+.projekt__flode,
+.projekt__spalt,
+.projekt__uppslag {
+  padding-block: calc(var(--traff) * 2) var(--traff);
+}
+
+.projekt__flode > details,
+.projekt__spalt > section {
+  margin-block-start: var(--traff);
+}
+
+.projekt__flode summary {
+  padding-block: var(--fyllnad);
+  border-block-end: var(--stroke) solid var(--linje);
+  box-shadow: 0 var(--stroke) var(--baseline) var(--linje-glod);
+  cursor: pointer;
+}
+
+.projekt__flode summary > .projekt__etikett {
+  display: inline;
+  border: 0;
+  box-shadow: none;
+}
+
+.projekt__flode .bildspel__bild {
+  transition: none;
+}
+
+.projekt .bildspel__reglage > button {
+  padding-inline: var(--fyllnad);
+  border: var(--stroke) solid var(--linje);
+  box-shadow: 0 0 var(--baseline) var(--linje-glod);
+}
+
+.projekt__flode details > div > a {
+  display: inline-block;
+  margin-block-start: var(--fyllnad);
+}
+
+.projekt__spalt p {
+  margin-block-start: var(--gutter);
+}
+
+
+.projekt__uppslag .projekt__mosaik > figure[data-slag] {
+  grid-column: 1 / span 2;
+}
+
+.projekt__uppslag .projekt__mosaik > figure[data-slag]:nth-of-type(even) {
+  grid-column: -3 / -1;
+}
+
+.projekt__uppslag .projekt__mosaik > figure[data-slag][data-lupp] {
+  grid-column: 1 / -1;
+}
