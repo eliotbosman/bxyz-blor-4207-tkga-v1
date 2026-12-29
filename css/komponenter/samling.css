@@ -39,8 +39,17 @@
   block-size: auto;
   aspect-ratio: var(--ratio-bild);
   border-radius: var(--a);
-  background: transparent;
+  background: var(--palett-papper);
   --poster-color: transparent;
+}
+
+.samling__yta > model-viewer {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.samling__yta > model-viewer::part(default-progress-bar) {
+  display: none;
 }
 
 .samling__text {

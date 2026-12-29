@@ -35,7 +35,7 @@
   grid-template-columns: var(--col) minmax(0, 1fr) var(--col);
 }
 
-.arkiv__artikel > .arkiv__galleri {
+.arkiv__artikel > :is(.arkiv__galleri, .atlas__karta) {
   grid-column: 2;
 }
 

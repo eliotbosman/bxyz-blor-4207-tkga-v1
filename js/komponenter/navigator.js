@@ -10,6 +10,7 @@ function starta(el) {
   const { signal } = lyssnare;
   let timer = 0;
   let mal = null;
+  let senastHjul = -Infinity;
 
   function avbryt() {
     clearInterval(timer);
@@ -50,7 +51,16 @@ function starta(el) {
     const riktning = Number(handelse.target.closest('button')?.dataset.riktning);
     if (riktning) bladdra(riktning);
   }, { signal });
-  linje.addEventListener('wheel', avbryt, { passive: true, signal });
+  linje.addEventListener('wheel', (handelse) => {
+    if (Math.abs(handelse.deltaX) >= Math.abs(handelse.deltaY)) {
+      avbryt();
+      return;
+    }
+    handelse.preventDefault();
+    const nyGest = handelse.timeStamp - senastHjul > 2 * matTid('--tau');
+    senastHjul = handelse.timeStamp;
+    if (nyGest && mal === null) bladdra(Math.sign(handelse.deltaY));
+  }, { passive: false, signal });
   linje.addEventListener('pointerdown', avbryt, { signal });
 
   return () => {
