@@ -7,6 +7,10 @@
   --dur-4: calc(var(--tau) * 4);
 }
 
+@view-transition {
+  navigation: auto;
+}
+
 ::view-transition-group(*),
 ::view-transition-old(*),
 ::view-transition-new(*) {

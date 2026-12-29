@@ -24,6 +24,8 @@
 }
 
 .arkiv__rad > * {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
   padding-inline: var(--fyllnad);
 }
 
@@ -51,6 +53,10 @@
 
 .arkiv__artikel > * {
   margin-block: var(--traff) calc(var(--traff) - var(--stroke));
+}
+
+.arkiv__artikel > .atlas__karta {
+  grid-column: 1 / -1;
 }
 
 .arkiv__artikel > .arkiv__galleri {

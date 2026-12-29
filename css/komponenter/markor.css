@@ -1,0 +1,34 @@
+/* BXYZ:..:eliot@bosmanxyz.xyz:..:.www.bosmanxyz.xyz */
+.markor {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: var(--lager-overlagg);
+  pointer-events: none;
+  translate: var(--markor-x) var(--markor-y);
+}
+
+.markor[hidden] {
+  display: none;
+}
+
+.markor__text {
+  display: flex;
+  align-items: center;
+  block-size: var(--u);
+  padding-inline: var(--gutter);
+  background: var(--palett-papper);
+  color: var(--palett-svart);
+  font-size: var(--typ-fot);
+  line-height: var(--typ-fot-hojd);
+  text-shadow: none;
+  translate: -50% -50%;
+}
+
+[data-markor="pa"] .navigator__linje,
+[data-markor="pa"] .navigator__linje * {
+  cursor: none;
+}
+
+[data-markor="pa"] .navigator__linje :is(a, button, button *) {
+  cursor: pointer;
+}

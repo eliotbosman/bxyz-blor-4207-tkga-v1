@@ -7,8 +7,9 @@ import samling from './komponenter/samling.js';
 import bildspel from './komponenter/bildspel.js';
 import lupp from './komponenter/lupp.js';
 import navigator from './komponenter/navigator.js';
+import markor from './komponenter/markor.js';
 
-registrera([samling, bildspel, lupp, navigator]);
+registrera([samling, bildspel, lupp, navigator, markor]);
 
 startaTema();
 startaSkarm();

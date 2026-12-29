@@ -2,3 +2,7 @@
 .rutnat__cell:nth-child(n + 49) {
   display: none;
 }
+
+.arkiv__rad {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) minmax(0, 2fr);
+}

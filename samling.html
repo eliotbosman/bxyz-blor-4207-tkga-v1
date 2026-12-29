@@ -20,12 +20,12 @@
   <ul class="navyta__lista" role="list">
     <li><a class="navyta__lank" href="index.html">index</a></li>
     <li><a class="navyta__lank" href="arkiv.html">archive</a></li>
-    <li><a class="navyta__lank" href="samling.html">objects</a></li>
+    <li><a class="navyta__lank" href="samling.html" aria-current="page">objects</a></li>
   </ul>
   <ul class="navyta__lista" role="list">
-    <li><a class="navyta__lank" href="#">contact</a></li>
-    <li><a class="navyta__lank" href="#">colophon</a></li>
-    <li><a class="navyta__lank" href="#">metadata</a></li>
+    <li><a class="navyta__lank" href="kontakt.html">contact</a></li>
+    <li><a class="navyta__lank" href="kolofon.html">colophon</a></li>
+    <li><a class="navyta__lank" href="atlas.html">maps</a></li>
   </ul>
 </nav>
 
@@ -36,109 +36,157 @@
     <ul class="samling__lista" role="list" data-komponent="samling">
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/leksaksbil.glb" alt="Interactive 3D model: Toy Car" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 55; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/tetraeder.glb" alt="Tetrahedron in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Toy Car</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Toy Car preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar" title="Model by Guido Odendahl and Eric Chadwick">Source · CC0</a><a href="assets/modeller/leksaksbil.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>tetrahedron</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize tetrahedron">Resize</button></span>
+            <span class="samling__rad">4 triangles</span>
+            <span class="samling__rad">stone</span>
+            <span class="samling__rad"><span>1856 B</span><a href="assets/modeller/tetraeder.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/avokado.glb" alt="Interactive 3D model: Avocado" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 55; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/kub.glb" alt="Cube in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Avocado</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Avocado preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado" title="Model by Microsoft">Source · CC0</a><a href="assets/modeller/avokado.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>cube</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize cube">Resize</button></span>
+            <span class="samling__rad">12 triangles</span>
+            <span class="samling__rad">fiber</span>
+            <span class="samling__rad"><span>2664 B</span><a href="assets/modeller/kub.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/lykta.glb" alt="Interactive 3D model: Lantern" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 96; --raster-styrka: 0.71; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/oktaeder.glb" alt="Octahedron in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Lantern</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Lantern preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern" title="Model by Microsoft and Frank Galligan">Source · CC0</a><a href="assets/modeller/lykta.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>octahedron</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize octahedron">Resize</button></span>
+            <span class="samling__rad">8 triangles</span>
+            <span class="samling__rad">cell</span>
+            <span class="samling__rad"><span>2168 B</span><a href="assets/modeller/oktaeder.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/leksaksbil.glb" alt="Interactive 3D model: Toy Car" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 90; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/dodekaeder.glb" alt="Dodecahedron in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Toy Car</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Toy Car preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar" title="Model by Guido Odendahl and Eric Chadwick">Source · CC0</a><a href="assets/modeller/leksaksbil.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>dodecahedron</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize dodecahedron">Resize</button></span>
+            <span class="samling__rad">36 triangles</span>
+            <span class="samling__rad">stone</span>
+            <span class="samling__rad"><span>5128 B</span><a href="assets/modeller/dodekaeder.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/avokado.glb" alt="Interactive 3D model: Avocado" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 82; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/ikosaeder.glb" alt="Icosahedron in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Avocado</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Avocado preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado" title="Model by Microsoft">Source · CC0</a><a href="assets/modeller/avokado.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>icosahedron</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize icosahedron">Resize</button></span>
+            <span class="samling__rad">20 triangles</span>
+            <span class="samling__rad">fiber</span>
+            <span class="samling__rad"><span>3488 B</span><a href="assets/modeller/ikosaeder.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/lykta.glb" alt="Interactive 3D model: Lantern" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 82; --raster-styrka: 0.71; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/pyramid4.glb" alt="Pyramid 4 in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Lantern</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Lantern preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern" title="Model by Microsoft and Frank Galligan">Source · CC0</a><a href="assets/modeller/lykta.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>pyramid 4</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize pyramid 4">Resize</button></span>
+            <span class="samling__rad">8 triangles</span>
+            <span class="samling__rad">cell</span>
+            <span class="samling__rad"><span>2248 B</span><a href="assets/modeller/pyramid4.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/avokado.glb" alt="Interactive 3D model: Avocado" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 81; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/pyramid6.glb" alt="Pyramid 6 in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Avocado</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Avocado preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado" title="Model by Microsoft">Source · CC0</a><a href="assets/modeller/avokado.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>pyramid 6</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize pyramid 6">Resize</button></span>
+            <span class="samling__rad">12 triangles</span>
+            <span class="samling__rad">stone</span>
+            <span class="samling__rad"><span>2652 B</span><a href="assets/modeller/pyramid6.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/lykta.glb" alt="Interactive 3D model: Lantern" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 68; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/prisma3.glb" alt="Prism 3 in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Lantern</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Lantern preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern" title="Model by Microsoft and Frank Galligan">Source · CC0</a><a href="assets/modeller/lykta.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>prism 3</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize prism 3">Resize</button></span>
+            <span class="samling__rad">12 triangles</span>
+            <span class="samling__rad">fiber</span>
+            <span class="samling__rad"><span>2668 B</span><a href="assets/modeller/prisma3.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/leksaksbil.glb" alt="Interactive 3D model: Toy Car" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 70; --raster-styrka: 0.71; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/prisma5.glb" alt="Prism 5 in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Toy Car</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Toy Car preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar" title="Model by Guido Odendahl and Eric Chadwick">Source · CC0</a><a href="assets/modeller/leksaksbil.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>prism 5</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize prism 5">Resize</button></span>
+            <span class="samling__rad">20 triangles</span>
+            <span class="samling__rad">cell</span>
+            <span class="samling__rad"><span>3484 B</span><a href="assets/modeller/prisma5.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/avokado.glb" alt="Interactive 3D model: Avocado" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 74; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/prisma6.glb" alt="Prism 6 in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Avocado</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Avocado preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado" title="Model by Microsoft">Source · CC0</a><a href="assets/modeller/avokado.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>prism 6</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize prism 6">Resize</button></span>
+            <span class="samling__rad">24 triangles</span>
+            <span class="samling__rad">stone</span>
+            <span class="samling__rad"><span>3892 B</span><a href="assets/modeller/prisma6.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/lykta.glb" alt="Interactive 3D model: Lantern" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 74; --raster-styrka: 0.70; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/prisma8.glb" alt="Prism 8 in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Lantern</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Lantern preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern" title="Model by Microsoft and Frank Galligan">Source · CC0</a><a href="assets/modeller/lykta.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>prism 8</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize prism 8">Resize</button></span>
+            <span class="samling__rad">32 triangles</span>
+            <span class="samling__rad">fiber</span>
+            <span class="samling__rad"><span>4716 B</span><a href="assets/modeller/prisma8.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>
       <li class="samling__post">
         <figure>
-          <model-viewer class="samling__yta" src="assets/modeller/leksaksbil.glb" alt="Interactive 3D model: Toy Car" camera-controls touch-action="pan-y" loading="lazy"></model-viewer>
+          <div class="samling__yta" data-raster="beraknad" style="--raster-celler: 74; --raster-styrka: 0.71; --raster-ton: saturate(3.00) contrast(2.00) brightness(0.85)">
+            <model-viewer src="assets/modeller/prisma12.glb" alt="Prism 12 in 3D" camera-controls interaction-prompt="none" touch-action="pan-y" loading="lazy"></model-viewer>
+          </div>
           <figcaption class="samling__text">
-            <span class="samling__rad"><span>Toy Car</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize Toy Car preview">Resize</button></span>
-            <span class="samling__rad"><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar" title="Model by Guido Odendahl and Eric Chadwick">Source · CC0</a><a href="assets/modeller/leksaksbil.glb" download>GLB</a></span>
+            <span class="samling__rad"><span>prism 12</span><button type="button" data-atgard="samling/vidga" aria-expanded="false" aria-label="Resize prism 12">Resize</button></span>
+            <span class="samling__rad">48 triangles</span>
+            <span class="samling__rad">cell</span>
+            <span class="samling__rad"><span>6348 B</span><a href="assets/modeller/prisma12.glb" download>GLB</a></span>
           </figcaption>
         </figure>
       </li>

@@ -17,6 +17,7 @@
 @import url("komponenter/stomme.css") layer(komponenter);
 @import url("komponenter/samling.css") layer(komponenter);
 @import url("komponenter/navigator.css") layer(komponenter);
+@import url("komponenter/markor.css") layer(komponenter);
 @import url("komponenter/projekt.css") layer(komponenter);
 @import url("komponenter/bildspel.css") layer(komponenter);
 @import url("komponenter/bild.css") layer(komponenter);
