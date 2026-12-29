@@ -122,9 +122,9 @@
   justify-self: center;
   appearance: none;
   border: 0;
-  inline-size: auto;
-  max-inline-size: 100%;
-  max-block-size: calc(var(--falt-block) / var(--rows) * 4);
+  --bildhojd: calc(var(--falt-block) / var(--rows) * 4);
+  inline-size: min(100%, calc(var(--bildhojd) * var(--ratio)));
+  max-block-size: var(--bildhojd);
 }
 
 
